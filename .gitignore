@@ -1,0 +1,30 @@
+# Laravel Dependencies & Secrets
+laravel-app/vendor/
+laravel-app/node_modules/
+laravel-app/.env
+laravel-app/.env.backup
+laravel-app/.phpunit.result.cache
+
+# Laravel Storage & Compiled Caches
+laravel-app/storage/logs/*.log
+laravel-app/storage/framework/cache/data/*
+!laravel-app/storage/framework/cache/data/.gitignore
+laravel-app/storage/framework/sessions/*
+!laravel-app/storage/framework/sessions/.gitignore
+laravel-app/storage/framework/views/*.php
+laravel-app/bootstrap/cache/*.php
+!laravel-app/bootstrap/cache/.gitignore
+
+# Python / ML Microservice
+ml-service/__pycache__/
+ml-service/*.pyc
+ml-service/*.pyo
+ml-service/.venv/
+ml-service/venv/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
